@@ -1,23 +1,22 @@
 # Valle Umbra Kart
 
-Sito web del circuito Valle Umbra Kart, realizzato come progetto personale per mostrare competenze nello sviluppo web full-stack e nella gestione di database.
+Sito web del circuito Valle Umbra Kart, realizzato come progetto personale.
 
 ## Descrizione
-Il sito fornisce informazioni sul circuito, le piste, eventi e servizi offerti, con gestione dinamica dei contenuti tramite PHP e database MySQL. Include funzionalità lato server per interazioni con gli utenti e gestione dati, come prenotazioni dei kart.
+Il sito fornisce informazioni sul circuito, la pista, eventi e servizi offerti, con gestione dei contenuti tramite PHP e database MySQL. Include funzionalità lato server per interazioni con gli utenti e gestione dati, come prenotazioni dei kart.
 
 ## Tecnologie utilizzate
 - HTML5
 - CSS3
 - PHP
 - MySQL (tramite phpMyAdmin)
-- Trigger e stored procedure per la gestione automatica dei dati
+- Trigger e stored procedur
 
 ## Funzionalità principali
 - Visualizzazione delle piste, eventi e servizi del circuito
 - Gestione dinamica dei contenuti tramite PHP e MySQL
 - Evita prenotazioni doppie tramite trigger e stored procedure
-- Layout chiaro e navigazione semplice
-
+  
 ## Database e logica lato server
 
 ### Trigger
