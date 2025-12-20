@@ -55,7 +55,7 @@ BEGIN
         VALUES (p_utente_id, p_kart_id, p_data, p_ora, 'confermato');
     END IF;
 END
-
+```
 ## Come visualizzare il progetto
 Per eseguire il sito è necessario un server locale con PHP e MySQL, come XAMPP o WAMP.  
 Tutti i file del progetto sono disponibili in questo repository.
