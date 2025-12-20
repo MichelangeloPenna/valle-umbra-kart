@@ -36,9 +36,10 @@ BEGIN
         SET NEW.note = 'Il kart è già stato prenotato per questo orario.';
     END IF;
 END
-
+```
 ### Stored Procedure
 Stored procedure utilizzata per gestire le prenotazioni dei kart, evitando conflitti sugli slot già occupati:
+```sql
 BEGIN
     IF EXISTS (
         SELECT 1 
