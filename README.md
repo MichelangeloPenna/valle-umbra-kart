@@ -22,6 +22,7 @@ Il sito fornisce informazioni sul circuito, le piste, eventi e servizi offerti, 
 
 ### Trigger
 Trigger utilizzato per evitare prenotazioni doppie dello stesso kart nello stesso orario:
+```sql
 BEGIN
     IF EXISTS (
         SELECT 1
