@@ -10,7 +10,7 @@ Il sito fornisce informazioni sul circuito, la pista, eventi e servizi offerti, 
 - CSS3
 - PHP
 - MySQL (tramite phpMyAdmin)
-- Trigger e stored procedur
+- Trigger e stored procedure
 
 ## Funzionalità principali
 - Visualizzazione delle piste, eventi e servizi del circuito
@@ -56,9 +56,21 @@ BEGIN
     END IF;
 END
 ```
+## Struttura del progetto
+- `index.php`: pagina principale con kart, tempi del mese e record della pista
+- `registrazione.php`, `Login.php`, `Logout.php`: registrazione e accesso degli utenti (password salvate con hash)
+- `prenotazione.php`: prenotazione dei kart, gestita in transazione tramite la stored procedure `InserisciPrenotazione`
+- `classifiche.php`: classifiche con i tempi mensili e i record della pista
+- `DbConnector.php`: classe per la connessione al database con PDO
+- file `.css`: stili delle singole pagine
+
 ## Come visualizzare il progetto
-Per eseguire il sito è necessario un server locale con PHP e MySQL, come XAMPP o WAMP.  
-Tutti i file del progetto sono disponibili in questo repository.
+1. Installare un server locale con PHP e MySQL, come XAMPP o WAMP.
+2. Copiare i file del progetto nella cartella del server (ad esempio `htdocs` in XAMPP).
+3. Creare in phpMyAdmin il database `valle_umbra_kart` con le tabelle `utenti`, `kart`, `prenotazioni`, `tempi_mensili` e `record_pista`, oltre al trigger e alla stored procedure descritti sopra.
+4. Aprire `http://localhost/` seguito dal nome della cartella del progetto.
+
+La connessione usa le impostazioni predefinite di XAMPP (utente `root` senza password), valide solo in locale.
 
 ## Autore
-Michelangelo – studente appassionato di sviluppo web e gestione database
+Michelangelo Penna – Junior Software Developer ([LinkedIn](https://www.linkedin.com/in/michelangelopenna))
